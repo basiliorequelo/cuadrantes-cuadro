@@ -1,0 +1,18 @@
+[
+  {"id": "tgb_gavi", "name": "TGB - GAVI", "color": "#00FF00", "text": "#000"},
+  {"id": "alonsi", "name": "ALONSI", "color": "#00FF00", "text": "#000"},
+  {"id": "vilches", "name": "VILCHES", "color": "#00FF00", "text": "#000"},
+  {"id": "goze", "name": "GOZE", "color": "#FF9900", "text": "#000"},
+  {"id": "casa_diego", "name": "CASA DIEGO", "color": "#00FF00", "text": "#000"},
+  {"id": "tiento", "name": "TIENTO", "color": "#00FF00", "text": "#000"},
+  {"id": "tapetece", "name": "T APETECE", "color": "#FF9900", "text": "#000"},
+  {"id": "bokaboom", "name": "BOKABOOM", "color": "#00FF00", "text": "#000"},
+  {"id": "bambara", "name": "BAMBARA", "color": "#00FF00", "text": "#000"},
+  {"id": "cordero", "name": "CORDERO", "color": "#FF9900", "text": "#000"},
+  {"id": "antojito", "name": "ANTOJITO", "color": "#00FF00", "text": "#000"},
+  {"id": "toni", "name": "TOÑI", "color": "#00FF00", "text": "#000"},
+  {"id": "asador", "name": "ASADOR TRIANILLA", "color": "#FF9900", "text": "#000"},
+  {"id": "casa_ubon", "name": "CASA UBON", "color": "#00FF00", "text": "#000"},
+  {"id": "sidharta", "name": "SIDHARTA", "color": "#00FF00", "text": "#000"},
+  {"id": "bambarra", "name": "BAMBARRA", "color": "#FF9900", "text": "#000"}
+]

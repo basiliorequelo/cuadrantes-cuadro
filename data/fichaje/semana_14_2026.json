@@ -1,0 +1,1214 @@
+{
+  "year": 2026,
+  "week": 14,
+  "extra_hours_pct": 12.0,
+  "week_start": "2026-03-30",
+  "week_end": "2026-04-05",
+  "generated_at": "6/4/26 0:01:39",
+  "variation": {
+    "min_pct": 4.0,
+    "max_pct": 8.0
+  },
+  "riders": [
+    {
+      "id": 1,
+      "name": "DAVID MONTOYA AGUILAR",
+      "display_name": "DAVID MONTOYA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.4363,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -1.416,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 21:44:48",
+          "fecha_fin": "02-04-2026 22:48:05",
+          "horas": 1.054994,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 5.499,
+          "start_jitter_sec": -12,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:42:22",
+          "fecha_fin": "03-04-2026 22:45:02",
+          "horas": 1.044678,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 4.468,
+          "start_jitter_sec": -158,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:48:19",
+          "fecha_fin": "04-04-2026 22:44:46",
+          "horas": 0.940856,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -5.914,
+          "start_jitter_sec": 199,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 14:31:18",
+          "fecha_fin": "05-04-2026 15:55:02",
+          "horas": 1.395748,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.95,
+          "start_jitter_sec": 78,
+          "kind": "day",
+          "locale": "BOKABOOM",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "EMILIO DIAZ ARCENEGUI",
+      "display_name": "EMILIO DIAZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.52,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 0.444,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 22:05:23",
+          "fecha_fin": "02-04-2026 23:25:14",
+          "horas": 1.330929,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 6.474,
+          "start_jitter_sec": 323,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:49:02",
+          "fecha_fin": "03-04-2026 23:07:51",
+          "horas": 1.313863,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.109,
+          "start_jitter_sec": 242,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:57:57",
+          "fecha_fin": "04-04-2026 22:54:58",
+          "horas": 0.950494,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -4.951,
+          "start_jitter_sec": -123,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 21:48:37",
+          "fecha_fin": "05-04-2026 22:44:06",
+          "horas": 0.924752,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.525,
+          "start_jitter_sec": 217,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ERNESTO RODRIGUEZ GARCIA",
+      "display_name": "ERNESTO RODRIGUEZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.5946,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 2.102,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 14:01:29",
+          "fecha_fin": "02-04-2026 15:36:15",
+          "horas": 1.579693,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.313,
+          "start_jitter_sec": 89,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 14:02:03",
+          "fecha_fin": "04-04-2026 15:38:36",
+          "horas": 1.609209,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.281,
+          "start_jitter_sec": 123,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 14:32:44",
+          "fecha_fin": "05-04-2026 15:57:04",
+          "horas": 1.405705,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.286,
+          "start_jitter_sec": 164,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "FRANCISCO GOMEZ MOLINA",
+      "display_name": "FRANCISCO GOMEZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.6189,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 2.642,
+      "sessions": [
+        {
+          "dia": "30-03-2026",
+          "fecha_inicio": "30-03-2026 14:44:56",
+          "fecha_fin": "30-03-2026 16:22:04",
+          "horas": 1.618915,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.928,
+          "start_jitter_sec": -4,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2026-03-30"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 14:12:09",
+          "fecha_fin": "02-04-2026 15:35:33",
+          "horas": 1.390129,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.325,
+          "start_jitter_sec": -171,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 14:16:50",
+          "fecha_fin": "04-04-2026 15:53:25",
+          "horas": 1.609838,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.323,
+          "start_jitter_sec": 110,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2026-04-04"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "JAVIER GALVEZ GONZALEZ",
+      "display_name": "JAVIER GALVEZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.4569,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -0.958,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 21:42:05",
+          "fecha_fin": "02-04-2026 22:45:55",
+          "horas": 1.063981,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.398,
+          "start_jitter_sec": -175,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:58:42",
+          "fecha_fin": "03-04-2026 23:03:21",
+          "horas": 1.077606,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.761,
+          "start_jitter_sec": -78,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 14:48:43",
+          "fecha_fin": "05-04-2026 16:12:21",
+          "horas": 1.394097,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.06,
+          "start_jitter_sec": 223,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2026-04-05"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 21:46:12",
+          "fecha_fin": "05-04-2026 22:41:28",
+          "horas": 0.921171,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.883,
+          "start_jitter_sec": 72,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "JAVIER RAMON GARCIA",
+      "display_name": "JAVIER RAMON",
+      "hours_contract": 2.0,
+      "hours_assigned": 3.0,
+      "fichaje_hours": 3.0695,
+      "cuadrante_hours": 3.0,
+      "delta_pct": 2.317,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 13:47:21",
+          "fecha_fin": "02-04-2026 15:39:55",
+          "horas": 1.876331,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 7.219,
+          "start_jitter_sec": 141,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 22:17:39",
+          "fecha_fin": "02-04-2026 23:29:14",
+          "horas": 1.193126,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -4.55,
+          "start_jitter_sec": 159,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2026-04-02"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "JOSE LUIS MARCHENA SANCHEZ",
+      "display_name": "JOSE LUIS",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.4799,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -0.447,
+      "sessions": [
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 22:27:18",
+          "fecha_fin": "03-04-2026 23:30:39",
+          "horas": 1.055964,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 5.596,
+          "start_jitter_sec": -162,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 14:17:31",
+          "fecha_fin": "04-04-2026 16:08:25",
+          "horas": 1.848484,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -7.576,
+          "start_jitter_sec": 151,
+          "kind": "day",
+          "locale": "BOKABOOM",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 15:05:47",
+          "fecha_fin": "05-04-2026 16:40:18",
+          "horas": 1.575473,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.032,
+          "start_jitter_sec": 347,
+          "kind": "day",
+          "locale": "CORDERO",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "JUAN ANTONIO VALDERRAMA BUSTILLO",
+      "display_name": "JUAN ANTONIO",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.2512,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -5.529,
+      "sessions": [
+        {
+          "dia": "31-03-2026",
+          "fecha_inicio": "31-03-2026 20:42:57",
+          "fecha_fin": "31-03-2026 22:08:32",
+          "horas": 1.426645,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.89,
+          "start_jitter_sec": -123,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2026-03-31"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:47:35",
+          "fecha_fin": "03-04-2026 22:42:48",
+          "horas": 0.920506,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.949,
+          "start_jitter_sec": 155,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 13:47:52",
+          "fecha_fin": "05-04-2026 15:42:06",
+          "horas": 1.904021,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.799,
+          "start_jitter_sec": 172,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "LUIS MIGUEL SANCHEZ RODRIGUEZ",
+      "display_name": "LUIS MIGUEL",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.25,
+      "fichaje_hours": 6.0553,
+      "cuadrante_hours": 6.25,
+      "delta_pct": -3.115,
+      "sessions": [
+        {
+          "dia": "01-04-2026",
+          "fecha_inicio": "01-04-2026 13:46:56",
+          "fecha_fin": "01-04-2026 15:41:08",
+          "horas": 1.903553,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.822,
+          "start_jitter_sec": 116,
+          "kind": "day",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-04-01"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 13:49:50",
+          "fecha_fin": "02-04-2026 15:43:51",
+          "horas": 1.900546,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.973,
+          "start_jitter_sec": 290,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 22:01:57",
+          "fecha_fin": "02-04-2026 23:12:32",
+          "horas": 1.176497,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -5.88,
+          "start_jitter_sec": 117,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 22:15:10",
+          "fecha_fin": "04-04-2026 23:19:39",
+          "horas": 1.07474,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.474,
+          "start_jitter_sec": 10,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2026-04-04"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "MANUEL BAENA BOZA",
+      "display_name": "MANUEL BAENA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.6359,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 3.02,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 21:45:12",
+          "fecha_fin": "02-04-2026 23:03:34",
+          "horas": 1.306349,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.508,
+          "start_jitter_sec": 12,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 22:03:32",
+          "fecha_fin": "03-04-2026 23:23:00",
+          "horas": 1.32469,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.975,
+          "start_jitter_sec": 212,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 22:27:07",
+          "fecha_fin": "04-04-2026 23:24:08",
+          "horas": 0.95047,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -4.953,
+          "start_jitter_sec": -173,
+          "kind": "night",
+          "locale": "ALONSI",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 21:43:25",
+          "fecha_fin": "05-04-2026 22:46:40",
+          "horas": 1.054354,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 5.435,
+          "start_jitter_sec": -95,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "MANUEL MUNIZ DOBLADO",
+      "display_name": "MANUEL MUNIZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.6562,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 3.471,
+      "sessions": [
+        {
+          "dia": "30-03-2026",
+          "fecha_inicio": "30-03-2026 20:59:37",
+          "fecha_fin": "30-03-2026 22:52:26",
+          "horas": 1.880548,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 7.46,
+          "start_jitter_sec": -23,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2026-03-30"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 22:19:29",
+          "fecha_fin": "03-04-2026 23:30:56",
+          "horas": 1.190861,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -4.731,
+          "start_jitter_sec": 269,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 13:47:32",
+          "fecha_fin": "05-04-2026 15:22:37",
+          "horas": 1.584813,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.654,
+          "start_jitter_sec": 152,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "MANUEL RAMOS CAMPOS",
+      "display_name": "MANUEL RAMOS",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.7485,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 5.522,
+      "sessions": [
+        {
+          "dia": "01-04-2026",
+          "fecha_inicio": "01-04-2026 21:47:48",
+          "fecha_fin": "01-04-2026 23:22:33",
+          "horas": 1.579262,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.284,
+          "start_jitter_sec": 168,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2026-04-01"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 14:45:01",
+          "fecha_fin": "03-04-2026 16:21:32",
+          "horas": 1.608656,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.244,
+          "start_jitter_sec": 1,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 14:28:59",
+          "fecha_fin": "04-04-2026 16:02:37",
+          "horas": 1.560566,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.038,
+          "start_jitter_sec": -61,
+          "kind": "day",
+          "locale": "TIENTO",
+          "date_iso": "2026-04-04"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "MARIO JAEN RUBIO",
+      "display_name": "MARIO JAEN",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.7669,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 5.931,
+      "sessions": [
+        {
+          "dia": "30-03-2026",
+          "fecha_inicio": "30-03-2026 20:46:51",
+          "fecha_fin": "30-03-2026 22:22:06",
+          "horas": 1.587696,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.846,
+          "start_jitter_sec": 111,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2026-03-30"
+        },
+        {
+          "dia": "31-03-2026",
+          "fecha_inicio": "31-03-2026 14:16:15",
+          "fecha_fin": "31-03-2026 15:51:19",
+          "horas": 1.584614,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.641,
+          "start_jitter_sec": 75,
+          "kind": "day",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-03-31"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 15:00:03",
+          "fecha_fin": "03-04-2026 16:35:43",
+          "horas": 1.594585,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.306,
+          "start_jitter_sec": 3,
+          "kind": "day",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "MARTA LOZANO MOLINA",
+      "display_name": "MARTA LOZANO",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 10.276,
+      "cuadrante_hours": 10.0,
+      "delta_pct": 2.76,
+      "sessions": [
+        {
+          "dia": "31-03-2026",
+          "fecha_inicio": "31-03-2026 21:35:50",
+          "fecha_fin": "31-03-2026 23:00:22",
+          "horas": 1.409055,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.063,
+          "start_jitter_sec": 350,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2026-03-31"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 15:04:26",
+          "fecha_fin": "02-04-2026 16:38:05",
+          "horas": 1.561066,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.071,
+          "start_jitter_sec": 266,
+          "kind": "day",
+          "locale": "BAMBARRA",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 22:19:56",
+          "fecha_fin": "02-04-2026 23:24:22",
+          "horas": 1.073977,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.398,
+          "start_jitter_sec": 296,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 14:35:33",
+          "fecha_fin": "03-04-2026 16:01:27",
+          "horas": 1.431922,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.539,
+          "start_jitter_sec": 333,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 22:17:47",
+          "fecha_fin": "03-04-2026 23:22:13",
+          "horas": 1.074085,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.408,
+          "start_jitter_sec": 167,
+          "kind": "night",
+          "locale": "CASA DIEGO",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:47:22",
+          "fecha_fin": "04-04-2026 22:51:19",
+          "horas": 1.0659,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.59,
+          "start_jitter_sec": 142,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 14:16:02",
+          "fecha_fin": "05-04-2026 15:53:03",
+          "horas": 1.616986,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.799,
+          "start_jitter_sec": 62,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2026-04-05"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 22:02:52",
+          "fecha_fin": "05-04-2026 23:05:26",
+          "horas": 1.043017,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 4.302,
+          "start_jitter_sec": 172,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "MIGUEL ANTONIO CAVA GONZALEZ",
+      "display_name": "MIGUEL ANTONIO",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.25,
+      "fichaje_hours": 6.4732,
+      "cuadrante_hours": 6.25,
+      "delta_pct": 3.571,
+      "sessions": [
+        {
+          "dia": "31-03-2026",
+          "fecha_inicio": "31-03-2026 21:16:25",
+          "fecha_fin": "31-03-2026 22:42:06",
+          "horas": 1.428128,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.791,
+          "start_jitter_sec": 85,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2026-03-31"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 13:49:28",
+          "fecha_fin": "02-04-2026 15:25:46",
+          "horas": 1.605179,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.012,
+          "start_jitter_sec": 268,
+          "kind": "day",
+          "locale": "ALONSI",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 22:30:36",
+          "fecha_fin": "02-04-2026 23:33:03",
+          "horas": 1.041027,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 4.103,
+          "start_jitter_sec": 36,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:45:39",
+          "fecha_fin": "03-04-2026 23:04:55",
+          "horas": 1.321188,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.695,
+          "start_jitter_sec": 39,
+          "kind": "night",
+          "locale": "GOZE",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 21:57:07",
+          "fecha_fin": "05-04-2026 23:01:46",
+          "horas": 1.077691,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.769,
+          "start_jitter_sec": -173,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "NICOLAS PINEDA LOPEZ",
+      "display_name": "NICOLAS PINEDA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.3494,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -3.347,
+      "sessions": [
+        {
+          "dia": "31-03-2026",
+          "fecha_inicio": "31-03-2026 14:58:26",
+          "fecha_fin": "31-03-2026 16:22:48",
+          "horas": 1.406137,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.258,
+          "start_jitter_sec": -94,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2026-03-31"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 21:42:12",
+          "fecha_fin": "02-04-2026 22:46:13",
+          "horas": 1.067133,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.713,
+          "start_jitter_sec": -168,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 13:49:04",
+          "fecha_fin": "03-04-2026 15:41:37",
+          "horas": 1.876091,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -6.195,
+          "start_jitter_sec": 244,
+          "kind": "day",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "PABLO CANOVAS TORRES",
+      "display_name": "PABLO CANOVAS",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.6634,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 3.631,
+      "sessions": [
+        {
+          "dia": "30-03-2026",
+          "fecha_inicio": "30-03-2026 21:03:41",
+          "fecha_fin": "30-03-2026 22:29:57",
+          "horas": 1.437832,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.145,
+          "start_jitter_sec": 221,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2026-03-30"
+        },
+        {
+          "dia": "01-04-2026",
+          "fecha_inicio": "01-04-2026 14:03:47",
+          "fecha_fin": "01-04-2026 15:40:57",
+          "horas": 1.619592,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.973,
+          "start_jitter_sec": 227,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-01"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 13:48:08",
+          "fecha_fin": "03-04-2026 15:24:29",
+          "horas": 1.606011,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.067,
+          "start_jitter_sec": 188,
+          "kind": "day",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "PABLO DORADO LOPEZ",
+      "display_name": "PABLO DORADO",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.4306,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -1.542,
+      "sessions": [
+        {
+          "dia": "30-03-2026",
+          "fecha_inicio": "30-03-2026 14:48:30",
+          "fecha_fin": "30-03-2026 16:14:09",
+          "horas": 1.427667,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.822,
+          "start_jitter_sec": 210,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2026-03-30"
+        },
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 21:47:30",
+          "fecha_fin": "02-04-2026 23:10:55",
+          "horas": 1.39028,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.315,
+          "start_jitter_sec": 150,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 14:05:26",
+          "fecha_fin": "03-04-2026 15:42:11",
+          "horas": 1.612702,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.513,
+          "start_jitter_sec": 326,
+          "kind": "day",
+          "locale": "BAMBARRA",
+          "date_iso": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "PEDRO MORENO QUIÑONES",
+      "display_name": "PEDRO MORENO",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.5298,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 0.662,
+      "sessions": [
+        {
+          "dia": "01-04-2026",
+          "fecha_inicio": "01-04-2026 21:49:45",
+          "fecha_fin": "01-04-2026 23:25:31",
+          "horas": 1.59617,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.411,
+          "start_jitter_sec": 285,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-01"
+        },
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 21:47:02",
+          "fecha_fin": "03-04-2026 22:42:33",
+          "horas": 0.925311,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.469,
+          "start_jitter_sec": 122,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 22:30:24",
+          "fecha_fin": "04-04-2026 23:34:08",
+          "horas": 1.062306,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.231,
+          "start_jitter_sec": 24,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 22:31:06",
+          "fecha_fin": "05-04-2026 23:27:51",
+          "horas": 0.946047,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -5.395,
+          "start_jitter_sec": 66,
+          "kind": "night",
+          "locale": "ALONSI",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "RAFAEL GARCIA POZO",
+      "display_name": "RAFAEL GARCIA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.802,
+      "cuadrante_hours": 4.5,
+      "delta_pct": 6.711,
+      "sessions": [
+        {
+          "dia": "01-04-2026",
+          "fecha_inicio": "01-04-2026 20:58:20",
+          "fecha_fin": "01-04-2026 23:06:53",
+          "horas": 2.142662,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.133,
+          "start_jitter_sec": -100,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-01"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:50:39",
+          "fecha_fin": "04-04-2026 23:25:46",
+          "horas": 1.585302,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.687,
+          "start_jitter_sec": 339,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 21:46:16",
+          "fecha_fin": "05-04-2026 22:50:42",
+          "horas": 1.07405,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.405,
+          "start_jitter_sec": 76,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "SEBASTIAN FUENTES FERNANDEZ",
+      "display_name": "SEBASTIAN FUENTES",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.4386,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -1.364,
+      "sessions": [
+        {
+          "dia": "02-04-2026",
+          "fecha_inicio": "02-04-2026 13:48:25",
+          "fecha_fin": "02-04-2026 15:14:40",
+          "horas": 1.437632,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.158,
+          "start_jitter_sec": 205,
+          "kind": "day",
+          "locale": "CORDERO",
+          "date_iso": "2026-04-02"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:42:38",
+          "fecha_fin": "04-04-2026 23:33:31",
+          "horas": 1.848184,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 5.611,
+          "start_jitter_sec": -142,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 22:03:41",
+          "fecha_fin": "05-04-2026 23:12:50",
+          "horas": 1.152769,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -7.778,
+          "start_jitter_sec": 221,
+          "kind": "night",
+          "locale": "GOZE",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "YASMANI LEDESMA PEREZ",
+      "display_name": "YASMANI LEDESMA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.5,
+      "fichaje_hours": 4.418,
+      "cuadrante_hours": 4.5,
+      "delta_pct": -1.822,
+      "sessions": [
+        {
+          "dia": "03-04-2026",
+          "fecha_inicio": "03-04-2026 14:05:43",
+          "fecha_fin": "03-04-2026 15:55:28",
+          "horas": 1.829294,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 4.531,
+          "start_jitter_sec": 343,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2026-04-03"
+        },
+        {
+          "dia": "04-04-2026",
+          "fecha_inicio": "04-04-2026 21:57:27",
+          "fecha_fin": "04-04-2026 23:22:26",
+          "horas": 1.416408,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.573,
+          "start_jitter_sec": -153,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2026-04-04"
+        },
+        {
+          "dia": "05-04-2026",
+          "fecha_inicio": "05-04-2026 22:19:44",
+          "fecha_fin": "05-04-2026 23:30:04",
+          "horas": 1.172295,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -6.216,
+          "start_jitter_sec": 284,
+          "kind": "night",
+          "locale": "CASA DIEGO",
+          "date_iso": "2026-04-05"
+        }
+      ]
+    }
+  ]
+}

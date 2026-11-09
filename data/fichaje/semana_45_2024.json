@@ -1,0 +1,1408 @@
+{
+  "year": 2024,
+  "week": 45,
+  "extra_hours_pct": 2.0,
+  "week_start": "2024-11-04",
+  "week_end": "2024-11-10",
+  "generated_at": "05/11/26 14:17",
+  "variation": {
+    "min_pct": 4.0,
+    "max_pct": 8.0
+  },
+  "riders": [
+    {
+      "id": 1,
+      "name": "DAVID DIAZ MARIN",
+      "display_name": "DAVID DIAZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.25,
+      "fichaje_hours": 4.1758,
+      "cuadrante_hours": 4.25,
+      "delta_pct": -1.746,
+      "sessions": [
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:00",
+          "fecha_fin": "07-11-2024 22:55",
+          "horas": 1.917539,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.123,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:15",
+          "fecha_fin": "08-11-2024 23:10",
+          "horas": 0.92796,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.204,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:19",
+          "horas": 1.330332,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 6.427,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ERNESTO RODRIGUEZ GARCIA",
+      "display_name": "ERNESTO RODRIGUEZ",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 10.0545,
+      "cuadrante_hours": 10.0,
+      "delta_pct": 0.545,
+      "sessions": [
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 21:30",
+          "fecha_fin": "05-11-2024 23:34",
+          "horas": 2.080372,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 4.019,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 21:30",
+          "fecha_fin": "06-11-2024 23:38",
+          "horas": 2.143323,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.166,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:30",
+          "fecha_fin": "07-11-2024 22:55",
+          "horas": 1.424628,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.025,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 14:45",
+          "fecha_fin": "09-11-2024 16:19",
+          "horas": 1.576851,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.123,
+          "kind": "day",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:23",
+          "horas": 1.398976,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.735,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 15:00",
+          "fecha_fin": "10-11-2024 16:25",
+          "horas": 1.430334,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.644,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "FERNANDO TIRADO LOPEZ",
+      "display_name": "FERNANDO TIRADO",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 10.3391,
+      "cuadrante_hours": 10.0,
+      "delta_pct": 3.391,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 20:45",
+          "fecha_fin": "04-11-2024 22:53",
+          "horas": 2.14968,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.484,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 14:45",
+          "fecha_fin": "05-11-2024 16:18",
+          "horas": 1.562292,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.153,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 14:45",
+          "fecha_fin": "06-11-2024 16:19",
+          "horas": 1.576194,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.08,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:45",
+          "fecha_fin": "07-11-2024 23:21",
+          "horas": 1.60227,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.818,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:30",
+          "fecha_fin": "08-11-2024 23:25",
+          "horas": 0.922875,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.712,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:45",
+          "fecha_fin": "10-11-2024 16:19",
+          "horas": 1.568966,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.598,
+          "kind": "day",
+          "locale": "TIENTO",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:30",
+          "fecha_fin": "10-11-2024 23:27",
+          "horas": 0.956786,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -4.321,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "FRANCISCO JAVIER SERRANO SIMON",
+      "display_name": "FRANCISCO JAVIER",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 10.4533,
+      "cuadrante_hours": 10.0,
+      "delta_pct": 4.533,
+      "sessions": [
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 15:00",
+          "fecha_fin": "05-11-2024 16:33",
+          "horas": 1.562163,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.144,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 22:00",
+          "fecha_fin": "05-11-2024 23:34",
+          "horas": 1.571015,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.734,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 20:45",
+          "fecha_fin": "06-11-2024 22:22",
+          "horas": 1.617394,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.826,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:15",
+          "fecha_fin": "08-11-2024 23:34",
+          "horas": 1.333102,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 6.648,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:10",
+          "horas": 1.176075,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -5.914,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 13:45",
+          "fecha_fin": "10-11-2024 15:54",
+          "horas": 2.153481,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.674,
+          "kind": "day",
+          "locale": "BOKABOOM",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 21:45",
+          "fecha_fin": "10-11-2024 22:47",
+          "horas": 1.040024,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 4.002,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "GONZALO FERNANDEZ SANCHEZ",
+      "display_name": "GONZALO FERNANDEZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.25,
+      "fichaje_hours": 4.3034,
+      "cuadrante_hours": 4.25,
+      "delta_pct": 1.256,
+      "sessions": [
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:23",
+          "horas": 1.396144,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.924,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:30",
+          "fecha_fin": "10-11-2024 16:06",
+          "horas": 1.600222,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.681,
+          "kind": "day",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:18",
+          "horas": 1.307032,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.563,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "JOSE MIGUEL PINEDA LOPEZ",
+      "display_name": "JOSE MIGUEL",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 5.9765,
+      "cuadrante_hours": 6.0,
+      "delta_pct": -0.392,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 14:30",
+          "fecha_fin": "04-11-2024 16:09",
+          "horas": 1.655148,
+          "hours_cuadrante": 1.75,
+          "variation_pct": -5.42,
+          "kind": "day",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:15",
+          "fecha_fin": "08-11-2024 23:34",
+          "horas": 1.319418,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.553,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:36",
+          "horas": 1.605895,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.06,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 15:00",
+          "fecha_fin": "10-11-2024 16:23",
+          "horas": 1.396009,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.933,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "JUAN CARLOS BURGOS ALVAREZ",
+      "display_name": "JUAN CARLOS",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.12,
+      "fichaje_hours": 9.7933,
+      "cuadrante_hours": 10.12,
+      "delta_pct": -3.228,
+      "sessions": [
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 21:30",
+          "fecha_fin": "05-11-2024 23:04",
+          "horas": 1.568033,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.536,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:00",
+          "fecha_fin": "07-11-2024 22:46",
+          "horas": 1.775871,
+          "hours_cuadrante": 1.87,
+          "variation_pct": -5.034,
+          "kind": "night",
+          "locale": "ALONSI",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:00",
+          "fecha_fin": "08-11-2024 22:56",
+          "horas": 0.937685,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -6.232,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 13:45",
+          "fecha_fin": "09-11-2024 15:36",
+          "horas": 1.859465,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -7.027,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:30",
+          "fecha_fin": "09-11-2024 23:33",
+          "horas": 1.066501,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.65,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 13:45",
+          "fecha_fin": "10-11-2024 15:09",
+          "horas": 1.414422,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.705,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:10",
+          "horas": 1.171351,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -6.292,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "LUIS MIGUEL SANCHEZ RODRIGUEZ",
+      "display_name": "LUIS MIGUEL",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 6.3455,
+      "cuadrante_hours": 6.0,
+      "delta_pct": 5.758,
+      "sessions": [
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:00",
+          "fecha_fin": "08-11-2024 23:20",
+          "horas": 1.338686,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.095,
+          "kind": "night",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 14:45",
+          "fecha_fin": "09-11-2024 16:21",
+          "horas": 1.605488,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.033,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:34",
+          "horas": 1.568201,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.547,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 21:45",
+          "fecha_fin": "10-11-2024 23:34",
+          "horas": 1.833082,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 4.748,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "MANUEL CAMPANARIO PEÑASCAL",
+      "display_name": "MANUEL CAMPANARIO",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 6.1515,
+      "cuadrante_hours": 6.0,
+      "delta_pct": 2.525,
+      "sessions": [
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 21:45",
+          "fecha_fin": "08-11-2024 23:25",
+          "horas": 1.676536,
+          "hours_cuadrante": 1.75,
+          "variation_pct": -4.198,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:15",
+          "fecha_fin": "09-11-2024 23:33",
+          "horas": 1.303249,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.26,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:45",
+          "fecha_fin": "10-11-2024 16:20",
+          "horas": 1.587295,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.82,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:35",
+          "horas": 1.584437,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.629,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "MANUEL FERNANDEZ CASADO",
+      "display_name": "MANUEL FERNANDEZ",
+      "hours_contract": 30.0,
+      "hours_assigned": 30.0,
+      "fichaje_hours": 29.1146,
+      "cuadrante_hours": 30.0,
+      "delta_pct": -2.951,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 14:45",
+          "fecha_fin": "04-11-2024 17:40",
+          "horas": 2.919926,
+          "hours_cuadrante": 2.75,
+          "variation_pct": 6.179,
+          "kind": "day",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 21:30",
+          "fecha_fin": "04-11-2024 23:21",
+          "horas": 1.86552,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -6.724,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 14:15",
+          "fecha_fin": "05-11-2024 17:14",
+          "horas": 2.990085,
+          "hours_cuadrante": 3.25,
+          "variation_pct": -7.997,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 20:45",
+          "fecha_fin": "05-11-2024 23:17",
+          "horas": 2.540338,
+          "hours_cuadrante": 2.75,
+          "variation_pct": -7.624,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 14:15",
+          "fecha_fin": "06-11-2024 17:19",
+          "horas": 3.082738,
+          "hours_cuadrante": 3.25,
+          "variation_pct": -5.147,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 21:00",
+          "fecha_fin": "06-11-2024 23:21",
+          "horas": 2.363175,
+          "hours_cuadrante": 2.5,
+          "variation_pct": -5.473,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 14:15",
+          "fecha_fin": "07-11-2024 15:49",
+          "horas": 1.581665,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.444,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:00",
+          "fecha_fin": "07-11-2024 23:22",
+          "horas": 2.383287,
+          "hours_cuadrante": 2.5,
+          "variation_pct": -4.669,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 14:45",
+          "fecha_fin": "08-11-2024 16:20",
+          "horas": 1.583957,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.597,
+          "kind": "day",
+          "locale": "ALONSI",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:00",
+          "fecha_fin": "08-11-2024 23:23",
+          "horas": 1.38896,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.403,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 13:45",
+          "fecha_fin": "09-11-2024 15:36",
+          "horas": 1.857413,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -7.129,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:23",
+          "horas": 1.385364,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.642,
+          "kind": "night",
+          "locale": "GOZE",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:15",
+          "fecha_fin": "10-11-2024 15:48",
+          "horas": 1.562639,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.176,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:36",
+          "horas": 1.609525,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.302,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "MIGUEL ANTONIO CAVA GONZALEZ",
+      "display_name": "MIGUEL ANTONIO",
+      "hours_contract": 30.0,
+      "hours_assigned": 30.0,
+      "fichaje_hours": 29.4001,
+      "cuadrante_hours": 30.0,
+      "delta_pct": -2.0,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 13:45",
+          "fecha_fin": "04-11-2024 17:18",
+          "horas": 3.551701,
+          "hours_cuadrante": 3.75,
+          "variation_pct": -5.288,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 21:00",
+          "fecha_fin": "04-11-2024 23:05",
+          "horas": 2.085164,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 4.258,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 14:00",
+          "fecha_fin": "05-11-2024 17:18",
+          "horas": 3.313489,
+          "hours_cuadrante": 3.5,
+          "variation_pct": -5.329,
+          "kind": "day",
+          "locale": "CASA UBON",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 22:00",
+          "fecha_fin": "05-11-2024 23:24",
+          "horas": 1.402816,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.479,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 14:15",
+          "fecha_fin": "06-11-2024 17:44",
+          "horas": 3.493463,
+          "hours_cuadrante": 3.25,
+          "variation_pct": 7.491,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 21:15",
+          "fecha_fin": "06-11-2024 23:40",
+          "horas": 2.429222,
+          "hours_cuadrante": 2.25,
+          "variation_pct": 7.965,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 15:00",
+          "fecha_fin": "07-11-2024 17:07",
+          "horas": 2.120689,
+          "hours_cuadrante": 2.25,
+          "variation_pct": -5.747,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:15",
+          "fecha_fin": "07-11-2024 23:20",
+          "horas": 2.09795,
+          "hours_cuadrante": 2.25,
+          "variation_pct": -6.758,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 14:30",
+          "fecha_fin": "08-11-2024 15:55",
+          "horas": 1.428933,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.738,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 21:45",
+          "fecha_fin": "08-11-2024 23:35",
+          "horas": 1.83673,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 4.956,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 15:00",
+          "fecha_fin": "09-11-2024 16:25",
+          "horas": 1.422365,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.176,
+          "kind": "day",
+          "locale": "CORDERO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 21:45",
+          "fecha_fin": "09-11-2024 23:23",
+          "horas": 1.639718,
+          "hours_cuadrante": 1.75,
+          "variation_pct": -6.302,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:00",
+          "fecha_fin": "10-11-2024 15:25",
+          "horas": 1.417371,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.509,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:15",
+          "fecha_fin": "10-11-2024 23:24",
+          "horas": 1.160505,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -7.16,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "MIRIAN ODALIZ RIOS MORALES",
+      "display_name": "MIRIAN ODALIZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.25,
+      "fichaje_hours": 4.3741,
+      "cuadrante_hours": 4.25,
+      "delta_pct": 2.92,
+      "sessions": [
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 21:00",
+          "fecha_fin": "07-11-2024 22:36",
+          "horas": 1.608439,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.229,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:35",
+          "horas": 1.592287,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.152,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:15",
+          "fecha_fin": "10-11-2024 23:25",
+          "horas": 1.173346,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -6.132,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "MOHAMMED EL ARFAOUI CHIBOUB",
+      "display_name": "MOHAMMED EL",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 10.2612,
+      "cuadrante_hours": 10.0,
+      "delta_pct": 2.612,
+      "sessions": [
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 14:45",
+          "fecha_fin": "07-11-2024 16:22",
+          "horas": 1.618444,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.896,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 14:45",
+          "fecha_fin": "08-11-2024 16:08",
+          "horas": 1.393422,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.105,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:30",
+          "fecha_fin": "08-11-2024 23:33",
+          "horas": 1.060571,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.057,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 13:45",
+          "fecha_fin": "09-11-2024 15:09",
+          "horas": 1.410178,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.988,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 21:45",
+          "fecha_fin": "09-11-2024 23:34",
+          "horas": 1.827092,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 4.405,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:00",
+          "fecha_fin": "10-11-2024 15:36",
+          "horas": 1.603441,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.896,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:15",
+          "fecha_fin": "10-11-2024 23:35",
+          "horas": 1.348054,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.844,
+          "kind": "night",
+          "locale": "ALONSI",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "PABLO PEREZ DOBLADO",
+      "display_name": "PABLO PEREZ",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 9.8092,
+      "cuadrante_hours": 10.0,
+      "delta_pct": -1.908,
+      "sessions": [
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 21:00",
+          "fecha_fin": "05-11-2024 22:50",
+          "horas": 1.841394,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -7.93,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 14:45",
+          "fecha_fin": "06-11-2024 16:19",
+          "horas": 1.581204,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.414,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 22:15",
+          "fecha_fin": "08-11-2024 23:25",
+          "horas": 1.170722,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -6.342,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 13:45",
+          "fecha_fin": "09-11-2024 15:07",
+          "horas": 1.381166,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.922,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:15",
+          "fecha_fin": "09-11-2024 23:33",
+          "horas": 1.309172,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.734,
+          "kind": "night",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:30",
+          "fecha_fin": "10-11-2024 16:05",
+          "horas": 1.590883,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.059,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-10"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:30",
+          "fecha_fin": "10-11-2024 23:26",
+          "horas": 0.934697,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -6.53,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "PEDRO JOSE JIMENEZ POZO",
+      "display_name": "PEDRO JOSE",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.28,
+      "fichaje_hours": 4.4061,
+      "cuadrante_hours": 4.28,
+      "delta_pct": 2.946,
+      "sessions": [
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 13:45",
+          "fecha_fin": "09-11-2024 15:23",
+          "horas": 1.643995,
+          "hours_cuadrante": 1.53,
+          "variation_pct": 7.451,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:19",
+          "horas": 1.322924,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.834,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:00",
+          "fecha_fin": "10-11-2024 15:26",
+          "horas": 1.439179,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.055,
+          "kind": "day",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "RAFAEL GARCIA POZO",
+      "display_name": "RAFAEL GARCIA",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 5.9807,
+      "cuadrante_hours": 6.0,
+      "delta_pct": -0.322,
+      "sessions": [
+        {
+          "dia": "05-11-2024",
+          "fecha_inicio": "05-11-2024 14:15",
+          "fecha_fin": "05-11-2024 15:40",
+          "horas": 1.431781,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.548,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-05"
+        },
+        {
+          "dia": "08-11-2024",
+          "fecha_inicio": "08-11-2024 13:45",
+          "fecha_fin": "08-11-2024 15:37",
+          "horas": 1.866872,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -6.656,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-08"
+        },
+        {
+          "dia": "09-11-2024",
+          "fecha_inicio": "09-11-2024 22:00",
+          "fecha_fin": "09-11-2024 23:20",
+          "horas": 1.334042,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 6.723,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-09"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 21:45",
+          "fecha_fin": "10-11-2024 23:05",
+          "horas": 1.348045,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.844,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "RUBEN DOMINGUEZ FERNANDEZ",
+      "display_name": "RUBEN DOMINGUEZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.25,
+      "fichaje_hours": 4.298,
+      "cuadrante_hours": 4.25,
+      "delta_pct": 1.129,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 21:15",
+          "fecha_fin": "04-11-2024 22:37",
+          "horas": 1.382117,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.859,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 14:00",
+          "fecha_fin": "07-11-2024 15:34",
+          "horas": 1.575112,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.007,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 22:00",
+          "fecha_fin": "10-11-2024 23:20",
+          "horas": 1.340799,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.264,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "RUBEN REINA LEON",
+      "display_name": "RUBEN REINA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.25,
+      "fichaje_hours": 4.2282,
+      "cuadrante_hours": 4.25,
+      "delta_pct": -0.513,
+      "sessions": [
+        {
+          "dia": "04-11-2024",
+          "fecha_inicio": "04-11-2024 21:30",
+          "fecha_fin": "04-11-2024 23:39",
+          "horas": 2.151114,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.556,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-04"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 20:45",
+          "fecha_fin": "06-11-2024 22:49",
+          "horas": 2.077073,
+          "hours_cuadrante": 2.25,
+          "variation_pct": -7.686,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-06"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "SANTIAGO SANMARTIN PEREZ",
+      "display_name": "SANTIAGO SANMARTIN",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 5.9146,
+      "cuadrante_hours": 6.0,
+      "delta_pct": -1.423,
+      "sessions": [
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 14:15",
+          "fecha_fin": "06-11-2024 15:52",
+          "horas": 1.618516,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.901,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "06-11-2024",
+          "fecha_inicio": "06-11-2024 21:45",
+          "fecha_fin": "06-11-2024 23:10",
+          "horas": 1.424296,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.047,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2024-11-06"
+        },
+        {
+          "dia": "07-11-2024",
+          "fecha_inicio": "07-11-2024 22:00",
+          "fecha_fin": "07-11-2024 23:26",
+          "horas": 1.438202,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.12,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2024-11-07"
+        },
+        {
+          "dia": "10-11-2024",
+          "fecha_inicio": "10-11-2024 14:45",
+          "fecha_fin": "10-11-2024 16:11",
+          "horas": 1.433622,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.425,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2024-11-10"
+        }
+      ]
+    }
+  ]
+}

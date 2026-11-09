@@ -1,0 +1,930 @@
+{
+  "year": 2025,
+  "week": 28,
+  "extra_hours_pct": 0.0,
+  "week_start": "2025-07-07",
+  "week_end": "2025-07-13",
+  "generated_at": "05/11/26 14:25",
+  "variation": {
+    "min_pct": 4.0,
+    "max_pct": 8.0
+  },
+  "riders": [
+    {
+      "id": 1,
+      "name": "ADAN ROJAS ROMAN",
+      "display_name": "ADAN ROJAS",
+      "hours_contract": 4.0,
+      "hours_assigned": 3.75,
+      "fichaje_hours": 3.634,
+      "cuadrante_hours": 3.75,
+      "delta_pct": -3.093,
+      "sessions": [
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 22:30",
+          "fecha_fin": "11-07-2025 23:32",
+          "horas": 1.048604,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 4.86,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:00",
+          "fecha_fin": "12-07-2025 23:23",
+          "horas": 1.394665,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.022,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:15",
+          "fecha_fin": "13-07-2025 23:26",
+          "horas": 1.190779,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -4.738,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "BERNABE BORREGO ORTIZ",
+      "display_name": "BERNABE BORREGO",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 3.9098,
+      "cuadrante_hours": 4.0,
+      "delta_pct": -2.255,
+      "sessions": [
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:00",
+          "fecha_fin": "12-07-2025 23:24",
+          "horas": 1.40522,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.319,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 13:45",
+          "fecha_fin": "13-07-2025 15:10",
+          "horas": 1.425384,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.974,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-13"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 21:45",
+          "fecha_fin": "13-07-2025 22:49",
+          "horas": 1.079234,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.923,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "CRISTIAN MUÑOZ ROMERO",
+      "display_name": "CRISTIAN MUÑOZ",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.0345,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 0.863,
+      "sessions": [
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 14:45",
+          "fecha_fin": "12-07-2025 16:18",
+          "horas": 1.565413,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.361,
+          "kind": "day",
+          "locale": "ALONSI",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:30",
+          "fecha_fin": "12-07-2025 23:34",
+          "horas": 1.073293,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 7.329,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 13:45",
+          "fecha_fin": "13-07-2025 15:08",
+          "horas": 1.395778,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.948,
+          "kind": "day",
+          "locale": "BAMBARA",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "DAVID MONTOYA AGUILAR",
+      "display_name": "DAVID MONTOYA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.1177,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 2.943,
+      "sessions": [
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 21:45",
+          "fecha_fin": "11-07-2025 23:18",
+          "horas": 1.565834,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.389,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 21:45",
+          "fecha_fin": "12-07-2025 22:41",
+          "horas": 0.93803,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -6.197,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 14:45",
+          "fecha_fin": "13-07-2025 16:21",
+          "horas": 1.61384,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.589,
+          "kind": "day",
+          "locale": "TIENTO",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "JOSE ESPIÑEIRA JIMENEZ",
+      "display_name": "JOSE ESPIÑEIRA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.1403,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 3.507,
+      "sessions": [
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 22:00",
+          "fecha_fin": "10-07-2025 23:36",
+          "horas": 1.607135,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.142,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:00",
+          "fecha_fin": "12-07-2025 23:11",
+          "horas": 1.186687,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -5.065,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:00",
+          "fecha_fin": "13-07-2025 23:20",
+          "horas": 1.346492,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.719,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "LUIS MIGUEL SANCHEZ RODRIGUEZ",
+      "display_name": "LUIS MIGUEL",
+      "hours_contract": 6.0,
+      "hours_assigned": 6.0,
+      "fichaje_hours": 5.8864,
+      "cuadrante_hours": 6.0,
+      "delta_pct": -1.893,
+      "sessions": [
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 21:45",
+          "fecha_fin": "10-07-2025 23:09",
+          "horas": 1.404398,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.373,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 22:00",
+          "fecha_fin": "11-07-2025 23:36",
+          "horas": 1.610062,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.337,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:00",
+          "fecha_fin": "12-07-2025 22:57",
+          "horas": 0.952264,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -4.774,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 13:45",
+          "fecha_fin": "13-07-2025 15:40",
+          "horas": 1.919714,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.014,
+          "kind": "day",
+          "locale": "BOKABOOM",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "MANUEL FERNANDEZ CASADO",
+      "display_name": "MANUEL FERNANDEZ",
+      "hours_contract": 30.0,
+      "hours_assigned": 30.0,
+      "fichaje_hours": 30.3484,
+      "cuadrante_hours": 30.0,
+      "delta_pct": 1.161,
+      "sessions": [
+        {
+          "dia": "07-07-2025",
+          "fecha_inicio": "07-07-2025 14:45",
+          "fecha_fin": "07-07-2025 17:40",
+          "horas": 2.927875,
+          "hours_cuadrante": 2.75,
+          "variation_pct": 6.468,
+          "kind": "day",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-07"
+        },
+        {
+          "dia": "07-07-2025",
+          "fecha_inicio": "07-07-2025 21:30",
+          "fecha_fin": "07-07-2025 23:23",
+          "horas": 1.88681,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -5.66,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2025-07-07"
+        },
+        {
+          "dia": "08-07-2025",
+          "fecha_inicio": "08-07-2025 13:45",
+          "fecha_fin": "08-07-2025 15:50",
+          "horas": 2.092697,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 4.635,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2025-07-08"
+        },
+        {
+          "dia": "08-07-2025",
+          "fecha_inicio": "08-07-2025 20:45",
+          "fecha_fin": "08-07-2025 23:22",
+          "horas": 2.631853,
+          "hours_cuadrante": 2.75,
+          "variation_pct": -4.296,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-08"
+        },
+        {
+          "dia": "09-07-2025",
+          "fecha_inicio": "09-07-2025 14:15",
+          "fecha_fin": "09-07-2025 17:18",
+          "horas": 3.061779,
+          "hours_cuadrante": 3.25,
+          "variation_pct": -5.791,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2025-07-09"
+        },
+        {
+          "dia": "09-07-2025",
+          "fecha_inicio": "09-07-2025 21:00",
+          "fecha_fin": "09-07-2025 23:36",
+          "horas": 2.616398,
+          "hours_cuadrante": 2.5,
+          "variation_pct": 4.656,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2025-07-09"
+        },
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 14:15",
+          "fecha_fin": "10-07-2025 17:10",
+          "horas": 2.920266,
+          "hours_cuadrante": 2.75,
+          "variation_pct": 6.192,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 21:00",
+          "fecha_fin": "10-07-2025 23:19",
+          "horas": 2.317293,
+          "hours_cuadrante": 2.5,
+          "variation_pct": -7.308,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 14:45",
+          "fecha_fin": "11-07-2025 16:21",
+          "horas": 1.607644,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.176,
+          "kind": "day",
+          "locale": "ALONSI",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 22:00",
+          "fecha_fin": "11-07-2025 23:24",
+          "horas": 1.416638,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.557,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 13:45",
+          "fecha_fin": "12-07-2025 15:50",
+          "horas": 2.08686,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 4.343,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:00",
+          "fecha_fin": "12-07-2025 23:34",
+          "horas": 1.576815,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 5.121,
+          "kind": "night",
+          "locale": "GOZE",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 14:15",
+          "fecha_fin": "13-07-2025 15:51",
+          "horas": 1.615425,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 7.695,
+          "kind": "day",
+          "locale": "GOZE",
+          "date_iso": "2025-07-13"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:00",
+          "fecha_fin": "13-07-2025 23:35",
+          "horas": 1.590029,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 6.002,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "MANUEL RAMOS CAMPOS",
+      "display_name": "MANUEL RAMOS",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 3.8985,
+      "cuadrante_hours": 4.0,
+      "delta_pct": -2.538,
+      "sessions": [
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 22:15",
+          "fecha_fin": "11-07-2025 23:26",
+          "horas": 1.183873,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -5.29,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 13:45",
+          "fecha_fin": "12-07-2025 15:08",
+          "horas": 1.39268,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -7.155,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 21:45",
+          "fecha_fin": "13-07-2025 23:04",
+          "horas": 1.32198,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.758,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "MARCO ANTONI MARTIN ARRIAZA",
+      "display_name": "MARCO ANTONI",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.0791,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 1.978,
+      "sessions": [
+        {
+          "dia": "07-07-2025",
+          "fecha_inicio": "07-07-2025 20:45",
+          "fecha_fin": "07-07-2025 22:10",
+          "horas": 1.430142,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -4.657,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2025-07-07"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 21:45",
+          "fecha_fin": "12-07-2025 23:05",
+          "horas": 1.34183,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.346,
+          "kind": "night",
+          "locale": "GOZE",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:00",
+          "fecha_fin": "13-07-2025 23:18",
+          "horas": 1.307119,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.57,
+          "kind": "night",
+          "locale": "TGB - GAVI",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "MARIO LLORI GONZALEZ",
+      "display_name": "MARIO LLORI",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.1173,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 2.933,
+      "sessions": [
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 13:45",
+          "fecha_fin": "11-07-2025 15:51",
+          "horas": 2.10899,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 5.449,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 21:45",
+          "fecha_fin": "11-07-2025 22:41",
+          "horas": 0.948154,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -5.185,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:15",
+          "fecha_fin": "13-07-2025 23:18",
+          "horas": 1.060109,
+          "hours_cuadrante": 1.0,
+          "variation_pct": 6.011,
+          "kind": "night",
+          "locale": "ALONSI",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "MIGUEL ANTONIO CAVA GONZALEZ",
+      "display_name": "MIGUEL ANTONIO",
+      "hours_contract": 30.0,
+      "hours_assigned": 30.0,
+      "fichaje_hours": 31.1616,
+      "cuadrante_hours": 30.0,
+      "delta_pct": 3.872,
+      "sessions": [
+        {
+          "dia": "07-07-2025",
+          "fecha_inicio": "07-07-2025 13:45",
+          "fecha_fin": "07-07-2025 17:47",
+          "horas": 4.043271,
+          "hours_cuadrante": 3.75,
+          "variation_pct": 7.821,
+          "kind": "day",
+          "locale": "ANTOJITO",
+          "date_iso": "2025-07-07"
+        },
+        {
+          "dia": "07-07-2025",
+          "fecha_inicio": "07-07-2025 21:00",
+          "fecha_fin": "07-07-2025 23:05",
+          "horas": 2.097232,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 4.862,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2025-07-07"
+        },
+        {
+          "dia": "08-07-2025",
+          "fecha_inicio": "08-07-2025 14:00",
+          "fecha_fin": "08-07-2025 17:44",
+          "horas": 3.744785,
+          "hours_cuadrante": 3.5,
+          "variation_pct": 6.994,
+          "kind": "day",
+          "locale": "CASA UBON",
+          "date_iso": "2025-07-08"
+        },
+        {
+          "dia": "08-07-2025",
+          "fecha_inicio": "08-07-2025 22:00",
+          "fecha_fin": "08-07-2025 23:34",
+          "horas": 1.570013,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.668,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2025-07-08"
+        },
+        {
+          "dia": "09-07-2025",
+          "fecha_inicio": "09-07-2025 14:45",
+          "fecha_fin": "09-07-2025 17:36",
+          "horas": 2.863941,
+          "hours_cuadrante": 2.75,
+          "variation_pct": 4.143,
+          "kind": "day",
+          "locale": "BAMBARRA",
+          "date_iso": "2025-07-09"
+        },
+        {
+          "dia": "09-07-2025",
+          "fecha_inicio": "09-07-2025 21:15",
+          "fecha_fin": "09-07-2025 23:35",
+          "horas": 2.349264,
+          "hours_cuadrante": 2.25,
+          "variation_pct": 4.412,
+          "kind": "night",
+          "locale": "BAMBARRA",
+          "date_iso": "2025-07-09"
+        },
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 15:00",
+          "fecha_fin": "10-07-2025 17:39",
+          "horas": 2.662964,
+          "hours_cuadrante": 2.5,
+          "variation_pct": 6.519,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 21:15",
+          "fecha_fin": "10-07-2025 23:40",
+          "horas": 2.417069,
+          "hours_cuadrante": 2.25,
+          "variation_pct": 7.425,
+          "kind": "night",
+          "locale": "BOKABOOM",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 14:30",
+          "fecha_fin": "11-07-2025 16:21",
+          "horas": 1.866115,
+          "hours_cuadrante": 1.75,
+          "variation_pct": 6.635,
+          "kind": "day",
+          "locale": "TGB - GAVI",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 21:45",
+          "fecha_fin": "11-07-2025 23:24",
+          "horas": 1.653596,
+          "hours_cuadrante": 1.75,
+          "variation_pct": -5.509,
+          "kind": "night",
+          "locale": "TOÑI",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 15:00",
+          "fecha_fin": "12-07-2025 16:24",
+          "horas": 1.415532,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -5.631,
+          "kind": "day",
+          "locale": "CORDERO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 21:45",
+          "fecha_fin": "12-07-2025 23:21",
+          "horas": 1.611693,
+          "hours_cuadrante": 1.75,
+          "variation_pct": -7.903,
+          "kind": "night",
+          "locale": "VILCHES",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 14:00",
+          "fecha_fin": "13-07-2025 15:33",
+          "horas": 1.560823,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.055,
+          "kind": "day",
+          "locale": "VILCHES",
+          "date_iso": "2025-07-13"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:15",
+          "fecha_fin": "13-07-2025 23:33",
+          "horas": 1.305271,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 4.422,
+          "kind": "night",
+          "locale": "ASADOR TRIANILLA",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "PABLO PEREZ DOBLADO",
+      "display_name": "PABLO PEREZ",
+      "hours_contract": 10.0,
+      "hours_assigned": 10.0,
+      "fichaje_hours": 9.8114,
+      "cuadrante_hours": 10.0,
+      "delta_pct": -1.886,
+      "sessions": [
+        {
+          "dia": "08-07-2025",
+          "fecha_inicio": "08-07-2025 21:00",
+          "fecha_fin": "08-07-2025 22:53",
+          "horas": 1.883971,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -5.801,
+          "kind": "night",
+          "locale": "CORDERO",
+          "date_iso": "2025-07-08"
+        },
+        {
+          "dia": "10-07-2025",
+          "fecha_inicio": "10-07-2025 21:30",
+          "fecha_fin": "10-07-2025 22:54",
+          "horas": 1.407736,
+          "hours_cuadrante": 1.5,
+          "variation_pct": -6.151,
+          "kind": "night",
+          "locale": "BAMBARA",
+          "date_iso": "2025-07-10"
+        },
+        {
+          "dia": "11-07-2025",
+          "fecha_inicio": "11-07-2025 22:15",
+          "fecha_fin": "11-07-2025 23:34",
+          "horas": 1.317616,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.409,
+          "kind": "night",
+          "locale": "CASA UBON",
+          "date_iso": "2025-07-11"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 13:45",
+          "fecha_fin": "12-07-2025 15:19",
+          "horas": 1.570282,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.685,
+          "kind": "day",
+          "locale": "TOÑI",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 22:15",
+          "fecha_fin": "12-07-2025 23:24",
+          "horas": 1.151029,
+          "hours_cuadrante": 1.25,
+          "variation_pct": -7.918,
+          "kind": "night",
+          "locale": "CASA DIEGO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 14:30",
+          "fecha_fin": "13-07-2025 16:03",
+          "horas": 1.560015,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.001,
+          "kind": "day",
+          "locale": "CASA DIEGO",
+          "date_iso": "2025-07-13"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:30",
+          "fecha_fin": "13-07-2025 23:25",
+          "horas": 0.920743,
+          "hours_cuadrante": 1.0,
+          "variation_pct": -7.926,
+          "kind": "night",
+          "locale": "SIDHARTA",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "PEDRO MORENO QUIÑONES",
+      "display_name": "PEDRO MORENO",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.047,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 1.175,
+      "sessions": [
+        {
+          "dia": "09-07-2025",
+          "fecha_inicio": "09-07-2025 21:30",
+          "fecha_fin": "09-07-2025 23:38",
+          "horas": 2.145398,
+          "hours_cuadrante": 2.0,
+          "variation_pct": 7.27,
+          "kind": "night",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-09"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 14:45",
+          "fecha_fin": "13-07-2025 16:39",
+          "horas": 1.901568,
+          "hours_cuadrante": 2.0,
+          "variation_pct": -4.922,
+          "kind": "day",
+          "locale": "TIENTO",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "RAUL PEÑA GARCIA",
+      "display_name": "RAUL PEÑA",
+      "hours_contract": 4.0,
+      "hours_assigned": 4.0,
+      "fichaje_hours": 4.2331,
+      "cuadrante_hours": 4.0,
+      "delta_pct": 5.828,
+      "sessions": [
+        {
+          "dia": "12-07-2025",
+          "fecha_inicio": "12-07-2025 21:45",
+          "fecha_fin": "12-07-2025 23:05",
+          "horas": 1.346092,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 7.687,
+          "kind": "night",
+          "locale": "TIENTO",
+          "date_iso": "2025-07-12"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 15:00",
+          "fecha_fin": "13-07-2025 16:33",
+          "horas": 1.562763,
+          "hours_cuadrante": 1.5,
+          "variation_pct": 4.184,
+          "kind": "day",
+          "locale": "T APETECE",
+          "date_iso": "2025-07-13"
+        },
+        {
+          "dia": "13-07-2025",
+          "fecha_inicio": "13-07-2025 22:00",
+          "fecha_fin": "13-07-2025 23:19",
+          "horas": 1.324195,
+          "hours_cuadrante": 1.25,
+          "variation_pct": 5.936,
+          "kind": "night",
+          "locale": "ANTOJITO",
+          "date_iso": "2025-07-13"
+        }
+      ]
+    }
+  ]
+}

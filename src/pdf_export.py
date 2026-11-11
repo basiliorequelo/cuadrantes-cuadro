@@ -1,7 +1,8 @@
-"""Exportación PDF del cuadrante (Chrome headless)."""
+"""Exportación PDF del cuadrante (Chrome/Chromium headless)."""
 
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import tempfile
@@ -12,7 +13,34 @@ from typing import Any
 from .build import OUT, output_stem
 from .render_html import CUADRANTE_CSS, render_cuadrante_body
 
-CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
+# Candidatos: macOS local + Chromium en Linux/Docker (Railway)
+_CHROME_CANDIDATES = (
+    os.environ.get("CHROME_PATH"),
+    os.environ.get("CHROMIUM_PATH"),
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
+    "/usr/bin/chromium",
+    "/usr/bin/chromium-browser",
+    "/usr/bin/google-chrome",
+    "/usr/bin/google-chrome-stable",
+    shutil.which("chromium"),
+    shutil.which("chromium-browser"),
+    shutil.which("google-chrome"),
+    shutil.which("google-chrome-stable"),
+)
+
+
+def find_chrome() -> Path:
+    for candidate in _CHROME_CANDIDATES:
+        if not candidate:
+            continue
+        path = Path(candidate)
+        if path.exists() and path.is_file():
+            return path
+    raise RuntimeError(
+        "No se encontró Google Chrome/Chromium para generar el PDF. "
+        "En cloud instala chromium o define CHROME_PATH."
+    )
 
 
 def filter_riders_for_export(data: dict[str, Any]) -> dict[str, Any]:
@@ -111,8 +139,7 @@ def render_pdf_html(data: dict[str, Any]) -> str:
 
 
 def export_pdf(data: dict[str, Any], output_dir: Path | None = None) -> Path:
-    if not CHROME.exists():
-        raise RuntimeError("No se encontró Google Chrome para generar el PDF")
+    chrome = find_chrome()
 
     out_dir = output_dir or OUT
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -127,18 +154,20 @@ def export_pdf(data: dict[str, Any], output_dir: Path | None = None) -> Path:
         # Chrome escribe en path absoluto
         tmp_pdf = tmp_path / "out.pdf"
         cmd = [
-            str(CHROME),
+            str(chrome),
             "--headless=new",
             "--disable-gpu",
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
             "--no-pdf-header-footer",
             f"--print-to-pdf={tmp_pdf}",
             "--print-to-pdf-no-header",
             html_path.resolve().as_uri(),
         ]
-        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
         if proc.returncode != 0 or not tmp_pdf.exists():
             raise RuntimeError(
-                "Chrome no pudo generar el PDF: "
+                "Chrome/Chromium no pudo generar el PDF: "
                 + (proc.stderr or proc.stdout or f"code={proc.returncode}")
             )
         shutil.copyfile(tmp_pdf, pdf_path)

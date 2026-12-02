@@ -11,7 +11,9 @@ from urllib.parse import parse_qs, urlparse
 
 from .build import build_cuadrante, export_cuadrante
 from .export_fichaje import build_fichaje_zip_bytes, export_fichaje_week
+from .export_pedidos import build_pedidos_zip_bytes
 from .pdf_export import export_pdf
+from .pedidos_simulate import DEFAULT_MEDIA, DEFAULT_OSCILACION_PCT
 from .render_html import CUADRANTE_CSS, render_cuadrante_body
 
 
@@ -79,6 +81,8 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     .ctrl input[type="number"] {{ width: 70px; }}
     .ctrl input.nav-year {{ width: 72px; }}
     .ctrl input.nav-week {{ width: 56px; }}
+    .ctrl input.media-num {{ width: 64px; }}
+    .ctrl input.total-num {{ width: 80px; }}
     .ctrl input[type="date"] {{ width: 140px; color-scheme: dark; }}
     .pct-value {{
       min-width: 52px;
@@ -100,6 +104,8 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     .btn-pdf:disabled {{ opacity: .55; cursor: wait; }}
     .btn-fichaje {{ background: #0c6b58; color: #fff; }}
     .btn-fichaje:disabled {{ opacity: .55; cursor: wait; }}
+    .btn-pedidos {{ background: #6b5b3e; color: #fff; }}
+    .btn-pedidos:disabled {{ opacity: .55; cursor: wait; }}
     .btn-mute {{ background: #486581; color: #fff; }}
     .btn-nav {{ background: #334e68; color: #fff; min-width: 36px; padding: 8px 10px; }}
     .week-range {{
@@ -147,15 +153,32 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
       <input id="pctNum" type="number" min="0" max="100" step="1" value="{extra_hours_pct:g}" />
       <span class="pct-value" id="pctLabel">+{extra_hours_pct:g}%</span>
     </div>
+    <div class="ctrl">
+      <label for="media">Media ped/h</label>
+      <input id="media" class="media-num" type="number" min="0.1" max="20" step="0.1" value="{DEFAULT_MEDIA:g}" />
+    </div>
+    <div class="ctrl">
+      <label for="totalPed">Pedidos semana</label>
+      <input id="totalPed" type="range" min="0" max="2000" step="1" value="0" />
+      <input id="totalPedNum" class="total-num" type="number" min="0" max="5000" step="1" value="0" />
+    </div>
+    <div class="ctrl">
+      <label for="osc">Oscilación ±%</label>
+      <input id="osc" type="range" min="0" max="40" step="1" value="{DEFAULT_OSCILACION_PCT:g}" />
+      <input id="oscNum" type="number" min="0" max="40" step="1" value="{DEFAULT_OSCILACION_PCT:g}" />
+      <span class="pct-value" id="oscLabel">±{DEFAULT_OSCILACION_PCT:g}%</span>
+    </div>
     <button class="btn btn-gen" id="btnGenerate" type="button">Generar HTML/JSON</button>
     <button class="btn btn-pdf" id="btnPdf" type="button">Descargar PDF</button>
     <button class="btn btn-fichaje" id="btnFichaje" type="button">Descargar fichajes</button>
+    <button class="btn btn-pedidos" id="btnPedidos" type="button">Descargar pedidos</button>
     <button class="btn btn-mute" id="btnReload" type="button">Recalcular</button>
     <div class="status" id="status">Listo</div>
     <div class="hint">
       Navega por año/semana o elige una fecha: se regenera con los trabajadores de alta en esa semana.
       PDF: solo riders con turnos, sin call ni columnas NO IMPRIMIR.
       Fichajes: Excel por rider con ±4–8% y llegada variable — solo local, no PROD.
+      Pedidos: media y total ligados a horas de firma; oscilación reparte peso entre riders.
     </div>
   </div>
   <div id="board">Cargando…</div>
@@ -163,6 +186,12 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     const pctRange = document.getElementById('pct');
     const pctNum = document.getElementById('pctNum');
     const pctLabel = document.getElementById('pctLabel');
+    const mediaEl = document.getElementById('media');
+    const totalPed = document.getElementById('totalPed');
+    const totalPedNum = document.getElementById('totalPedNum');
+    const osc = document.getElementById('osc');
+    const oscNum = document.getElementById('oscNum');
+    const oscLabel = document.getElementById('oscLabel');
     const statusEl = document.getElementById('status');
     const board = document.getElementById('board');
     const titleEl = document.getElementById('title');
@@ -173,6 +202,7 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     const btnGenerate = document.getElementById('btnGenerate');
     const btnPdf = document.getElementById('btnPdf');
     const btnFichaje = document.getElementById('btnFichaje');
+    const btnPedidos = document.getElementById('btnPedidos');
     const btnReload = document.getElementById('btnReload');
     const btnPrev = document.getElementById('btnPrev');
     const btnNext = document.getElementById('btnNext');
@@ -180,6 +210,11 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     let currentYear = {year};
     let currentWeek = {week};
     let currentPct = Number(pctRange.value) || 0;
+    let currentMedia = Number(mediaEl.value) || {DEFAULT_MEDIA:g};
+    let currentTotal = 0;
+    let currentOsc = Number(osc.value) || {DEFAULT_OSCILACION_PCT:g};
+    let lastFichajeHours = 0;
+    let syncingPedidos = false;
     let busy = false;
     let syncingDate = false;
 
@@ -242,6 +277,35 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
       pctLabel.textContent = '+' + currentPct + '%';
     }}
 
+    function syncOscLabel(v) {{
+      currentOsc = Number(v) || 0;
+      osc.value = String(currentOsc);
+      oscNum.value = String(currentOsc);
+      oscLabel.textContent = '±' + currentOsc + '%';
+    }}
+
+    function applyTotalFromMedia() {{
+      if (!lastFichajeHours) return;
+      syncingPedidos = true;
+      currentTotal = Math.max(0, Math.round(currentMedia * lastFichajeHours));
+      const max = Math.max(2000, currentTotal);
+      totalPed.max = String(max);
+      totalPed.value = String(currentTotal);
+      totalPedNum.value = String(currentTotal);
+      syncingPedidos = false;
+    }}
+
+    function applyMediaFromTotal() {{
+      if (!lastFichajeHours) {{
+        currentMedia = Number(mediaEl.value) || 0;
+        return;
+      }}
+      syncingPedidos = true;
+      currentMedia = currentTotal / lastFichajeHours;
+      mediaEl.value = String(Math.round(currentMedia * 100) / 100);
+      syncingPedidos = false;
+    }}
+
     async function loadCuadrante() {{
       if (busy) return;
       busy = true;
@@ -258,9 +322,12 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
         const t = payload.data.totals;
         const boundsOk = payload.data.mins_ok && (payload.data.maxs_ok !== false);
         const mins = boundsOk ? 'Rangos OK' : 'Fuera de min/máx';
+        lastFichajeHours = Number(t.assigned_hours) || 0;
+        applyTotalFromMedia();
         setStatus(
           mins + ' · ' + t.riders + ' riders · Contrato ' + t.contract_hours +
-          'h · Objetivo ' + t.target_hours + 'h · Asignadas ' + t.assigned_hours + 'h',
+          'h · Objetivo ' + t.target_hours + 'h · Asignadas ' + t.assigned_hours +
+          'h · Pedidos ~' + currentTotal,
           boundsOk ? 'ok' : 'err'
         );
         // sincronizar rango real del backend
@@ -303,6 +370,26 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
     pctNum.addEventListener('keydown', (e) => {{
       if (e.key === 'Enter') schedulePctLoad(e.target.value);
     }});
+
+    mediaEl.addEventListener('change', () => {{
+      if (syncingPedidos) return;
+      currentMedia = Math.max(0, Number(mediaEl.value) || 0);
+      applyTotalFromMedia();
+    }});
+    totalPed.addEventListener('input', (e) => {{
+      if (syncingPedidos) return;
+      currentTotal = Math.max(0, Number(e.target.value) || 0);
+      totalPedNum.value = String(currentTotal);
+      applyMediaFromTotal();
+    }});
+    totalPedNum.addEventListener('change', (e) => {{
+      if (syncingPedidos) return;
+      currentTotal = Math.max(0, Number(e.target.value) || 0);
+      totalPed.value = String(Math.min(Number(totalPed.max), currentTotal));
+      applyMediaFromTotal();
+    }});
+    osc.addEventListener('input', (e) => syncOscLabel(e.target.value));
+    oscNum.addEventListener('change', (e) => syncOscLabel(e.target.value));
 
     navYear.addEventListener('change', () => goToWeek(navYear.value, navWeek.value));
     navWeek.addEventListener('change', () => goToWeek(navYear.value, navWeek.value));
@@ -347,16 +434,13 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
       }}
     }});
 
-    btnPdf.addEventListener('click', async () => {{
-      btnPdf.disabled = true;
-      setStatus('Generando PDF…', 'busy');
+    async function downloadZip(url, fallbackName, btn, busyMsg) {{
+      btn.disabled = true;
+      setStatus(busyMsg, 'busy');
       try {{
-        const url = '/api/pdf?year=' + currentYear +
-          '&week=' + currentWeek +
-          '&extra_hours_pct=' + encodeURIComponent(currentPct);
         const res = await fetch(url);
         if (!res.ok) {{
-          let msg = 'No se pudo generar el PDF';
+          let msg = 'Error en descarga';
           try {{
             const err = await res.json();
             msg = err.error || msg;
@@ -366,7 +450,7 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
         const blob = await res.blob();
         const disp = res.headers.get('Content-Disposition') || '';
         const match = /filename="?([^"]+)"?/.exec(disp);
-        const filename = match ? match[1] : ('semana_' + currentWeek + '_' + currentYear + '.pdf');
+        const filename = match ? match[1] : fallbackName;
         const a = document.createElement('a');
         a.href = URL.createObjectURL(blob);
         a.download = filename;
@@ -374,47 +458,36 @@ def interactive_page(year: int, week: int, extra_hours_pct: float) -> str:
         a.click();
         a.remove();
         URL.revokeObjectURL(a.href);
-        setStatus('PDF descargado: ' + filename, 'ok');
+        setStatus('Descargado: ' + filename, 'ok');
       }} catch (err) {{
         setStatus(String(err.message || err), 'err');
       }} finally {{
-        btnPdf.disabled = false;
+        btn.disabled = false;
       }}
+    }}
+
+    btnPdf.addEventListener('click', () => {{
+      const url = '/api/pdf?year=' + currentYear +
+        '&week=' + currentWeek +
+        '&extra_hours_pct=' + encodeURIComponent(currentPct);
+      downloadZip(url, 'semana_' + currentWeek + '_' + currentYear + '.pdf', btnPdf, 'Generando PDF…');
     }});
 
-    btnFichaje.addEventListener('click', async () => {{
-      btnFichaje.disabled = true;
-      setStatus('Generando fichajes Excel…', 'busy');
-      try {{
-        const url = '/api/fichaje?year=' + currentYear +
-          '&week=' + currentWeek +
-          '&extra_hours_pct=' + encodeURIComponent(currentPct);
-        const res = await fetch(url);
-        if (!res.ok) {{
-          let msg = 'No se pudo generar el fichaje';
-          try {{
-            const err = await res.json();
-            msg = err.error || msg;
-          }} catch (_) {{}}
-          throw new Error(msg);
-        }}
-        const blob = await res.blob();
-        const disp = res.headers.get('Content-Disposition') || '';
-        const match = /filename="?([^"]+)"?/.exec(disp);
-        const filename = match ? match[1] : ('fichajes_S' + currentWeek + '_' + currentYear + '.zip');
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        URL.revokeObjectURL(a.href);
-        setStatus('Fichajes descargados: ' + filename, 'ok');
-      }} catch (err) {{
-        setStatus(String(err.message || err), 'err');
-      }} finally {{
-        btnFichaje.disabled = false;
-      }}
+    btnFichaje.addEventListener('click', () => {{
+      const url = '/api/fichaje?year=' + currentYear +
+        '&week=' + currentWeek +
+        '&extra_hours_pct=' + encodeURIComponent(currentPct);
+      downloadZip(url, 'fichajes_S' + currentWeek + '_' + currentYear + '.zip', btnFichaje, 'Generando fichajes…');
+    }});
+
+    btnPedidos.addEventListener('click', () => {{
+      const url = '/api/pedidos?year=' + currentYear +
+        '&week=' + currentWeek +
+        '&extra_hours_pct=' + encodeURIComponent(currentPct) +
+        '&media=' + encodeURIComponent(currentMedia) +
+        '&total=' + encodeURIComponent(currentTotal) +
+        '&oscilacion_pct=' + encodeURIComponent(currentOsc);
+      downloadZip(url, 'pedidos_S' + currentWeek + '_' + currentYear + '.zip', btnPedidos, 'Generando pedidos…');
     }});
 
     syncNavUI();
@@ -536,6 +609,38 @@ class PreviewHandler(BaseHTTPRequestHandler):
                 self._send_json(400, {"error": str(exc)})
             return
 
+        if parsed.path == "/api/pedidos":
+            qs = parse_qs(parsed.query)
+            try:
+                year = int(qs.get("year", [self.year])[0])
+                week = int(qs.get("week", [self.week])[0])
+                pct = float(qs.get("extra_hours_pct", [self.extra_hours_pct])[0])
+                media = float(qs.get("media", [DEFAULT_MEDIA])[0])
+                osc = float(qs.get("oscilacion_pct", [DEFAULT_OSCILACION_PCT])[0])
+                total_raw = qs.get("total", [None])[0]
+                total = int(total_raw) if total_raw not in (None, "") else None
+                raw, filename, _result = build_pedidos_zip_bytes(
+                    year,
+                    week,
+                    pct,
+                    media=media if total is None else None,
+                    total_pedidos=total,
+                    oscilacion_pct=osc,
+                )
+                self.send_response(200)
+                self.send_header("Content-Type", "application/zip")
+                self.send_header("Content-Length", str(len(raw)))
+                self.send_header(
+                    "Content-Disposition",
+                    f'attachment; filename="{filename}"',
+                )
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(raw)
+            except Exception as exc:  # noqa: BLE001
+                self._send_json(400, {"error": str(exc)})
+            return
+
         self._send_json(404, {"error": "Not found"})
 
     def do_POST(self) -> None:  # noqa: N802
@@ -589,7 +694,7 @@ def main(argv: list[str] | None = None) -> int:
     server = ThreadingHTTPServer((args.host, args.port), PreviewHandler)
     url = f"http://{args.host}:{args.port}/?week={args.week}&year={args.year}"
     print(f"Preview interactivo: {url}")
-    print("Slider · Generar · PDF · Fichajes Excel · Ctrl+C para salir")
+    print("Slider horas · Media/pedidos · Fichajes · Pedidos · Ctrl+C para salir")
     if not args.no_open:
         webbrowser.open(url)
     try:

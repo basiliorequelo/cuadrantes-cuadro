@@ -1,6 +1,6 @@
 # Cuadrantes TOP INNOVA
 
-Preview interactivo de cuadrantes semanales + export Excel de fichaje.
+Preview interactivo de cuadrantes semanales + export Excel de fichaje y de pedidos (media ped/h, total semanal y oscilación ±%).
 
 ## Local
 

@@ -51,7 +51,7 @@
     "name": "ALEJANDRO ROMANO CONTRERAS",
     "period_label": "ALEJANDRO ROMANO CONTRERAS",
     "start": "06-10-2026",
-    "end": null,
+    "end": "11-11-2026",
     "hours_contract": 4,
     "role": "rider"
   },
@@ -60,6 +60,14 @@
     "period_label": "ALEJANDRO SANCHEZ SERRANO",
     "start": "07-02-2024",
     "end": "26-02-2024",
+    "hours_contract": 4,
+    "role": "rider"
+  },
+  {
+    "name": "ALVARO ESPARRAGOSO ROMAN",
+    "period_label": "ALVARO ESPARRAGOSO ROMAN",
+    "start": "11-11-2026",
+    "end": null,
     "hours_contract": 4,
     "role": "rider"
   },
@@ -80,8 +88,8 @@
     "role": "rider"
   },
   {
-    "name": "ALVARO MORENO QUIÑONES",
-    "period_label": "ALVARO MORENO QUIÑONES",
+    "name": "ALVARO MORENO QUINONES",
+    "period_label": "ALVARO MORENO QUINONES",
     "start": "14-10-2026",
     "end": null,
     "hours_contract": 4,
@@ -136,8 +144,8 @@
     "role": "rider"
   },
   {
-    "name": "ANGEL ROMERO PEÑA",
-    "period_label": "ANGEL ROMERO PEÑA",
+    "name": "ANGEL ROMERO PENA",
+    "period_label": "ANGEL ROMERO PENA",
     "start": "04-06-2026",
     "end": "30-08-2026",
     "hours_contract": 2,
@@ -156,7 +164,7 @@
     "period_label": "ANTONIO MANUE RUIZ MAQUEDA",
     "start": "28-05-2026",
     "end": null,
-    "hours_contract": 4,
+    "hours_contract": 6,
     "role": "rider"
   },
   {
@@ -243,7 +251,7 @@
     "name": "DAVID MONTOYA AGUILAR",
     "period_label": "DAVID MONTOYA AGUILAR",
     "start": "20-03-2025",
-    "end": null,
+    "end": "15-11-2026",
     "hours_contract": 4,
     "role": "rider"
   },
@@ -260,6 +268,14 @@
     "period_label": "ENRIQUE MIGUEZ MEJIAS",
     "start": "11-02-2025",
     "end": "14-03-2025",
+    "hours_contract": 4,
+    "role": "rider"
+  },
+  {
+    "name": "ERIC GARCIA PINERO",
+    "period_label": "ERIC GARCIA PINERO",
+    "start": "25-11-2026",
+    "end": null,
     "hours_contract": 4,
     "role": "rider"
   },
@@ -353,7 +369,7 @@
   },
   {
     "name": "FRANCISCO JAVIER SERRANO SIMON",
-    "period_label": "FRANCISCO JAVIER SERRANO SIMON (2º)",
+    "period_label": "FRANCISCO JAVIER SERRANO SIMON (2º periodo)",
     "start": "01-07-2024",
     "end": "06-07-2025",
     "hours_contract": 10,
@@ -443,7 +459,7 @@
     "name": "JESUS JAEN RUBIO",
     "period_label": "JESUS JAEN RUBIO",
     "start": "29-04-2026",
-    "end": null,
+    "end": "01-11-2026",
     "hours_contract": 4,
     "role": "rider"
   },
@@ -452,7 +468,7 @@
     "period_label": "JESUS SANCHEZ BARRERA",
     "start": "26-05-2026",
     "end": null,
-    "hours_contract": 4,
+    "hours_contract": 6,
     "role": "rider"
   },
   {
@@ -524,7 +540,7 @@
     "period_label": "JUAN PENA SERRANO",
     "start": "09-06-2026",
     "end": null,
-    "hours_contract": 4,
+    "hours_contract": 6,
     "role": "rider"
   },
   {
@@ -593,7 +609,7 @@
   },
   {
     "name": "MANUEL JESUS SALAS CARRILLO",
-    "period_label": "MANUEL JESUS SALAS CARRILLO (2º)",
+    "period_label": "MANUEL JESUS SALAS CARRILLO (2º periodo)",
     "start": "04-09-2025",
     "end": "07-12-2025",
     "hours_contract": 2,
@@ -689,17 +705,25 @@
   },
   {
     "name": "MIGUEL ANTONIO CAVA GONZALEZ",
-    "period_label": "MIGUEL ANTONIO CAVA GONZALEZ (2º)",
+    "period_label": "MIGUEL ANTONIO CAVA GONZALEZ (2º periodo)",
     "start": "13-09-2025",
     "end": null,
-    "hours_contract": 6,
+    "hours_contract": 8,
+    "role": "rider"
+  },
+  {
+    "name": "MIGUEL ATIENZA GOMEZ",
+    "period_label": "MIGUEL ATIENZA GOMEZ",
+    "start": "17-11-2026",
+    "end": null,
+    "hours_contract": 4,
     "role": "rider"
   },
   {
     "name": "MIGUEL MARTIN MORENO",
     "period_label": "MIGUEL MARTIN MORENO",
     "start": "27-10-2026",
-    "end": null,
+    "end": "08-11-2026",
     "hours_contract": 4,
     "role": "rider"
   },
@@ -800,8 +824,8 @@
     "role": "rider"
   },
   {
-    "name": "PEDRO MORENO QUIÑONES",
-    "period_label": "PEDRO MORENO QUIÑONES",
+    "name": "PEDRO MORENO QUINONES",
+    "period_label": "PEDRO MORENO QUINONES",
     "start": "01-07-2025",
     "end": "24-04-2026",
     "hours_contract": 4,
@@ -813,14 +837,6 @@
     "start": "09-11-2023",
     "end": "09-02-2025",
     "hours_contract": 6,
-    "role": "rider"
-  },
-  {
-    "name": "RAFAEL GARCIA POZO",
-    "period_label": "RAFAEL GARCIA POZO (2º periodo)",
-    "start": "04-09-2025",
-    "end": "30-06-2026",
-    "hours_contract": 4,
     "role": "rider"
   },
   {
@@ -901,6 +917,14 @@
     "start": "16-11-2023",
     "end": "28-01-2024",
     "hours_contract": 6,
+    "role": "rider"
+  },
+  {
+    "name": "TAOUFYQ BAALLAL",
+    "period_label": "TAOUFYQ BAALLAL",
+    "start": "11-11-2026",
+    "end": null,
+    "hours_contract": 4,
     "role": "rider"
   },
   {

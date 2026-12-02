@@ -1,9 +1,14 @@
 services:
   - type: web
     name: cuadrantes-cuadro
-    runtime: python
+    runtime: docker
     plan: free
-    buildCommand: pip install -r requirements.txt
-    startCommand: python -m src.preview --no-open --host 0.0.0.0
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     autoDeploy: true
     healthCheckPath: /
+    envVars:
+      - key: CHROME_PATH
+        value: /usr/bin/chromium
+      - key: CHROMIUM_PATH
+        value: /usr/bin/chromium

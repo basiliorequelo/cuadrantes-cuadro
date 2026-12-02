@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: cuadrantes-cuadro
+    name: cuadrantes-cuadro-teas
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
